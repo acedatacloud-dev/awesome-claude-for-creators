@@ -108,6 +108,7 @@ I have a call with [name, role, company] about [topic]. Here's what I know: [not
 
 - [anthropics/skills](https://github.com/anthropics/skills): Anthropic's official skill examples. Read a few before writing your own.
 - [outlier-radar](https://github.com/danielleroberts/outlier-radar): finds the Reels outperforming their own creator's baseline this week, rates them against your brief and writes your angle on each. Comes with a Claude skill.
+- [ai-content-team](https://github.com/danielleroberts/ai-content-team): a four-agent content team for Claude Code. A Director picks ideas, a Fact Desk checks every claim, a Writer drafts in your voice and a Gate fails anything that could run under someone else's name.
 - [anthropics/claude-code](https://github.com/anthropics/claude-code): Claude Code itself, with docs and examples.
 
 ## Video and visuals
