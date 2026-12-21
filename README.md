@@ -122,6 +122,7 @@ I have a call with [name, role, company] about [topic]. Here's what I know: [not
 - [Anthropic Learn](https://www.anthropic.com/learn): free courses on using Claude well.
 - [anthropics/courses](https://github.com/anthropics/courses): hands-on courses, including prompt engineering.
 - [anthropics/anthropic-cookbook](https://github.com/anthropics/anthropic-cookbook): recipes for building with Claude.
+- [Product photo to approved poster (Chinese)](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-studio-poster-workflow): a worked café example for briefing a product visual, checking the label and price in the draft, and getting approval before printing.
 
 ## Rules worth keeping
 
